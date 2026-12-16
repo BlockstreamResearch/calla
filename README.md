@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="calla.pdf">Paper (PDF)</a> ·
-  <a href="https://eprint.iacr.org/2026/XXXX">ePrint</a> ·
+  <a href="https://eprint.iacr.org/2026/3211">ePrint</a> ·
   <a href="formal-verification">Lean 4 formalization</a>
 </p>
 
